@@ -8,6 +8,6 @@ Jonadan
 
 jonadan0821@icloud.com
 
-✔ **포트폴리오 (Notion)**
+✔ **포트폴리오**
 
-[Notion](https://www.notion.so/621c21ec25dd4c3794bb873c6bc0b6ae)
+[Portfoilio](https://portfolio.jonadan0821.chatgpt.site)
